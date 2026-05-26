@@ -1,0 +1,42 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "NODE_ENV=test jest --detectOpenHandles --forceExit",
+    "test:docker": "sh -c 'NODE_ENV=test jest --detectOpenHandles --forceExit'",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "check:menu-pool": "node check-menu-pool.js",
+    "analyze:recipe-gaps": "node analyze-recipe-gaps.js",
+    "fill:targeted": "node targeted-fill.js",
+    "import:generated-recipes": "node import-generated-recipes.js",
+    "backup:db": "node backup-db.js",
+    "images:assign": "node assign-recipe-images.js",
+    "export:recipes-translation": "node export-recipes-translation.js",
+    "split:recipes-translation": "node split-recipes-translation.js",
+    "recipes:data": "node recipe-data-cli.js",
+    "recipes:fix-title-spacing": "node fix-recipe-title-spacing.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.4"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.2.2"
+  }
+}

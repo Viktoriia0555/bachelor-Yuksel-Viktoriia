@@ -1,0 +1,38 @@
+{
+  "dailySuggestion": {
+    "fallback": "AI suggests keeping your meals balanced and hydrated throughout the day.",
+    "loading": "Loading AI suggestion...",
+    "menuBased": "Based on your current weekly menu.",
+    "title": "Daily suggestion"
+  },
+  "errors": {
+    "favorite": "Failed to update favorites.",
+    "load": "Failed to load the home page."
+  },
+  "mealNames": {
+    "breakfast": "Breakfast",
+    "dinner": "Dinner",
+    "lunch": "Lunch",
+    "meal": "Meal"
+  },
+  "nutrition": {
+    "kcal": "{{value}} kcal",
+    "protein": "{{value}}g protein"
+  },
+  "recommendations": {
+    "empty": "We could not find recommendations right now. Try updating preferences or check the recipes catalog.",
+    "loading": "Loading recommendations...",
+    "seeMore": "See More",
+    "subtitle": "Curated based on your dietary preferences",
+    "title": "Recommended for you"
+  },
+  "weeklyMenu": {
+    "empty": "Your weekly menu has not been generated yet. Create one from your profile preferences and it will appear here.",
+    "loading": "Loading your weekly menu preview...",
+    "open": "Open My Menu",
+    "subtitle": "Curated based on your dietary preferences",
+    "title": "Quick Weekly Menu",
+    "tryAgain": "Try again",
+    "viewFull": "View Full Menu"
+  }
+}

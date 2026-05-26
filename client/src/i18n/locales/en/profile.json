@@ -1,0 +1,70 @@
+{
+  "auth": {
+    "email": "Email",
+    "fullName": "Full name",
+    "password": "Password"
+  },
+  "foodPreferences": {
+    "allergies": "Allergies",
+    "diet": "Diet",
+    "goal": "Goal",
+    "maxCookingTime": "Max cooking time",
+    "mealsPerDay": "Meals per day",
+    "title": "Food Preferences",
+    "options": {
+      "balanced": "Balanced",
+      "vegan": "Vegan",
+      "vegetarian": "Vegetarian",
+      "pescatarian": "Pescatarian",
+      "glutenFree": "Gluten-free",
+      "dairyFree": "Dairy-free",
+      "highProtein": "High-protein",
+      "lowCarb": "Low-carb",
+      "loseWeight": "Lose weight",
+      "gainWeight": "Gain weight",
+      "eatHealthy": "Eat healthy",
+      "maintainWeight": "Maintain weight",
+      "nuts": "Nuts",
+      "soy": "Soy",
+      "dairy": "Dairy",
+      "eggs": "Eggs",
+      "wheat": "Wheat",
+      "fish": "Fish",
+      "gluten": "Gluten"
+    }
+  },
+  "page": {
+    "title": "Profile",
+    "loading": "Loading profile...",
+    "userLabel": "User profile"
+  },
+  "messages": {
+    "authSaved": "Profile updated successfully.",
+    "preferencesSaved": "Food preferences updated successfully."
+  },
+  "errors": {
+    "load": "Failed to load profile.",
+    "invalidEmail": "Please enter a valid email address.",
+    "updateAuth": "Failed to update profile.",
+    "updatePreferences": "Failed to update food preferences."
+  },
+  "options": {
+    "none": "None",
+    "cooking": {
+      "under15": "Under 15 min",
+      "from15To30": "15-30 min",
+      "from30To60": "30-60 min",
+      "over60": "60+ min"
+    },
+    "meals": {
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "snack": "Snack",
+      "supper": "Supper",
+      "fallback": "Meal {{number}}"
+    },
+    "saving": "Saving...",
+    "saveChanges": "Save Changes"
+  }
+}

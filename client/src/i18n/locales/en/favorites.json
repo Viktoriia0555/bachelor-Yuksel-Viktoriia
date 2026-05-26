@@ -1,0 +1,17 @@
+{
+  "page": {
+    "label": "Favorite recipes",
+    "title": "Your Favorite Recipes",
+    "loading": "Loading favorite recipes...",
+    "empty": "You have no favorite recipes yet."
+  },
+  "errors": {
+    "load": "Failed to load favorite recipes.",
+    "favorite": "Failed to update favorites."
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner"
+  }
+}

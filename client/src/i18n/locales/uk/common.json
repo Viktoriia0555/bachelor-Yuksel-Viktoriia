@@ -1,0 +1,46 @@
+{
+  "actions": {
+    "add": "Добавити",
+    "back": "Назад",
+    "cancel": "Відмінити",
+    "close": "Закрити",
+    "delete": "Видалити",
+    "edit": "Змінити",
+    "next": "Далі",
+    "save": "Зберегти",
+    "saveChanges": "Зберегти зміни",
+    "search": "Пошук",
+    "submit": "Надіслати",
+    "tryAgain": "Спробуйте ще раз"
+  },
+  "meals": {
+    "breakfast": "Сніданок",
+    "lunch": "Обід",
+    "dinner": "Веччеря",
+    "snack": "Перекус",
+    "supper": "Післявечірок",
+    "fallback": "Трапез {{number}}"
+  },
+  "language": {
+    "change": "Змінити мову",
+    "en": "English",
+    "uk": "Українська"
+  },
+  "nav": {
+    "favorites": "Улюблені",
+    "home": "Головна",
+    "myMenu": "Моє меню",
+    "primary": "Основна навігація",
+    "profile": "Профіль",
+    "recipes": "Рецепти"
+  },
+  "status": {
+    "empty": "No results found.",
+    "loading": "Завантаження..."
+  },
+  "userMenu": {
+    "logout": "Вийти",
+    "open": "Відкрити меню профілю",
+    "openProfile": "Відкрити профіль"
+  }
+}

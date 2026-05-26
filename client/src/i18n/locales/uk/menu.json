@@ -1,0 +1,101 @@
+{
+  "actions": {
+    "add": "Добавити",
+    "addRecipe": "Добавити рецепт",
+    "explain": "Поясни моє меню",
+    "explaining": "Генерація...",
+    "generate": "Створити меню",
+    "generating": "Створення..."
+  },
+  "addRecipeModal": {
+    "title": "Добавити рецепт до меню",
+    "close": "Закрити вікно",
+    "day": "День",
+    "meals": "Прийом їжі",
+    "search": "Пошук",
+    "searchLabel": "Пошук рецепта за назвою чи інградієнтом",
+    "searchPlaceholder": "Пошук за назвою чи інградієнтом",
+    "result": "Результат",
+    "loading": "Завантаження рецептів...",
+    "empty": "Рецептів не знайдено",
+    "preview": "Передогляд",
+    "choosePreview": "Оберіть рецепт для передогляду",
+    "calories": "Калорії",
+    "protein": "Білки",
+    "fat": "Жири",
+    "carb": "Вуглеводи",
+    "cancel": "Скасувати",
+    "add": "Добавити до меню",
+    "adding": "Додавання...",
+    "chooseBeforeAdd": "Виберіть рецепт, перш ніж додавати його до меню.",
+    "errorAdd": "Не вдалося додати рецепт до меню.",
+    "errorLoad": "Не вдалося завантажити рецепт",
+    "monday": "Понеділок",
+    "tuesday": "Вівторок",
+    "wednesday": "Середа",
+    "thursday": "Четвер",
+    "friday": "П'ятниця",
+    "saturday": "Субота",
+    "sunday": "Неділя",
+    "fallbackMeal": "Прийомів їжі {{number}}",
+    "formatKcal": "{{value}} ккал",
+    "formatGrams": "{{value}} г",
+    "formatMinutes": "{{value}} хв",
+    "formatServings": "{{value}} порцій"
+  },
+  "errors": {
+    "clearSlot": "Не вдалося очистити слот меню.",
+    "explain": "Не вдалося пояснити меню",
+    "generate": "Не вдалося створити меню",
+    "load": "Не вдалося завантажити меню"
+  },
+  "format": {
+    "kcal": "{{value}} ккал",
+    "mealFallback": "Прийомів їжі {{number}}",
+    "mealsPerDay": "Прийомів їжі/день: {{value}}",
+    "removeRecipe": "Видалити {{recipeTitle}} з {{dayName}} {{mealName}}"
+  },
+  "meals": {
+    "breakfast": "Сніданок",
+    "lunch": "Обід",
+    "dinner": "Веччеря",
+    "snack": "Перекус",
+    "supper": "Післявечірок"
+  },
+  "grid": {
+    "day": "День",
+    "label": "Сітка тижневого меню",
+    "loading": "Завантаження меню..."
+  },
+  "days": {
+    "short": {
+      "monday": "Пн",
+      "tuesday": "Вт",
+      "wednesday": "Ср",
+      "thursday": "Чт",
+      "friday": "Пт",
+      "saturday": "Сб",
+      "sunday": "Нд"
+    }
+  },
+  "page": {
+    "actionsLabel": "Weekly menu actions",
+    "subtitle": "Складіть план харчування на тиждень або створіть меню на основі вашого профілю.",
+    "thisWeek": "Цей тиждень",
+    "title": "Тижневе меню"
+  },
+  "ai": {
+    "placeholder": "Згенеруйте пояснення...",
+    "title": "ШІ пояснення меню"
+  },
+  "fallback": {
+    "message": "За точними налаштуваннями знайдено недостатньо рецептів: {{matched}} із потрібних {{required}}. Застосовано fallback: {{steps}}.",
+    "steps": {
+      "withoutGoal": "не враховано ціль харчування",
+      "relaxedTime": "збільшено допустимий час приготування до {{minutes}} хв",
+      "withoutGoalAndTime": "не враховано ціль та збільшено час приготування до {{minutes}} хв",
+      "repeats": "дозволено повтори рецептів, щоб заповнити тиждень",
+      "general": "розширено правила відбору"
+    }
+  }
+}

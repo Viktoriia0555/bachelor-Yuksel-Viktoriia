@@ -1,0 +1,582 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+  width: min(100%, var(--container-width));
+  margin-inline: auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.arrowIcon {
+  width: 1.75rem;
+  height: auto;
+}
+
+.breadcrumbCurrent {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 35.25%);
+  gap: clamp(1.25rem, 3.75vw, 3rem);
+  align-items: center;
+  width: 100%;
+  min-height: 20.5rem;
+  padding: clamp(1.375rem, 2.8vw, 2.25rem) clamp(1.25rem, 3vw, 2.4375rem) clamp(1.5rem, 3.2vw, 2.5625rem) clamp(1.375rem, 3.4vw, 2.75rem);
+  border-radius: var(--radius-hero);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.heroContent {
+  display: grid;
+  align-content: start;
+}
+
+.title {
+  color: var(--color-text-primary);
+  font-size: 1.625rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 1.5625rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 8.125rem;
+  height: 2.875rem;
+  padding-inline: 0.75rem;
+  border-radius: var(--radius-card);
+  background: var(--color-accent-soft);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.recipeMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0.875rem;
+  margin-top: 2.125rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.tags + .recipeMeta {
+  margin-top: 1.375rem;
+}
+
+.time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.servings {
+  white-space: nowrap;
+}
+
+.recipeMetaSeparator {
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.clockIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.625rem, 1.5vw, 1.1875rem);
+  margin-top: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.addButton,
+.insightButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.3125rem;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-action);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.addButton {
+  gap: 0.5rem;
+  width: auto;
+  min-width: clamp(9rem, 13.75vw, 11rem);
+  padding-inline: clamp(0.625rem, 1.25vw, 1rem);
+  background: var(--gradient-accent-action);
+  color: #ffffff;
+}
+
+.addCalendarIcon {
+  width: 1.5625rem;
+  height: 1.5625rem;
+  filter: brightness(0) invert(1);
+}
+
+.insightButton {
+  gap: 0.5rem;
+  width: auto;
+  min-width: clamp(11rem, 18.5vw, 14.8125rem);
+  padding-inline: clamp(0.625rem, 1.25vw, 1rem);
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-surface);
+  color: var(--color-accent);
+}
+
+.insightButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.insightButtonIcon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.heroImage,
+.heroImagePlaceholder {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 451 / 251;
+  border-radius: var(--radius-md);
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+.heroImagePlaceholder {
+  background:
+    linear-gradient(135deg, rgba(255, 115, 34, 0.16), rgba(255, 165, 81, 0.2)),
+    #fff6ef;
+}
+
+.nutritionGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.875vw, 1.5rem);
+}
+
+.nutritionCard {
+  display: grid;
+  align-content: center;
+  gap: 0.5rem;
+  height: 6.375rem;
+  padding-inline: clamp(1rem, 2.1875vw, 1.75rem);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.nutritionCard strong {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.nutritionCard span {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.detailGrid {
+  width: 100%;
+}
+
+.detailPanelsMerged {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.875vw, 1.5rem);
+  width: 100%;
+}
+
+.detailPanelDivider {
+  display: none;
+}
+
+.detailPanel {
+  min-height: 26.5625rem;
+  padding: clamp(1.25rem, 2.5vw, 2rem) clamp(1.25rem, 2.65625vw, 2.125rem);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.detailPanel h2 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.ingredientsList,
+.instructionsList {
+  display: grid;
+  gap: 0.875rem;
+  margin-top: 1.4375rem;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.35;
+}
+
+.ingredientsList {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.ingredientsList li::marker {
+  color: var(--color-accent);
+}
+
+.instructionsList {
+  padding-left: 1.5rem;
+  list-style: decimal;
+}
+
+.aiPanel {
+  min-height: 6.125rem;
+  padding: 1.125rem 1.5rem;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.aiHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.aiIcon {
+  width: 2.1875rem;
+  height: 2.1875rem;
+}
+
+.aiHeader h2 {
+  color: var(--color-accent);
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.aiPanel p {
+  margin-top: 0.4375rem;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.3;
+}
+
+.status {
+  width: min(100%, var(--container-width));
+  margin-inline: auto;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+@media (min-width: 768px) and (max-width: 1139px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .heroImage,
+  .heroImagePlaceholder {
+    order: -1;
+    width: 100%;
+  }
+
+  .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    width: 100%;
+  }
+
+  .addButton,
+  .insightButton {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .page {
+    gap: 1rem;
+    padding-bottom: var(--space-3);
+  }
+
+  .breadcrumbs {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    padding-inline: var(--space-3);
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+
+  .arrowIcon {
+    width: 1rem;
+    height: auto;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    border-radius: var(--radius-panel);
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .heroImage,
+  .heroImagePlaceholder {
+    order: -1;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    border-radius: 0;
+    object-fit: cover;
+    aspect-ratio: 369 / 183;
+  }
+
+  .heroContent {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 0.625rem;
+    padding: 0.75rem 0 0;
+  }
+
+  .title {
+    margin: 0;
+    margin-top: 0.375rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .tags {
+    gap: 0.5rem;
+    margin-top: 0;
+  }
+
+  .tags + .recipeMeta {
+    margin-top: 0.25rem;
+  }
+
+  .tag {
+    min-width: 0;
+    height: auto;
+    min-height: 1.75rem;
+    padding-inline: 0.5rem;
+    font-size: 0.875rem;
+    white-space: normal;
+  }
+
+  .recipeMeta {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+
+  .clockIcon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .actions {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 0.5rem;
+    margin: 0;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+
+  .actions::-webkit-scrollbar {
+    display: none;
+  }
+
+  .addButton,
+  .insightButton {
+    flex: 1 1 0;
+    justify-content: center;
+    min-width: min(42vw, 8.5rem);
+    width: auto;
+    height: auto;
+    min-height: 2.75rem;
+    padding: 0.5rem;
+    gap: 0.375rem;
+    font-size: 0.875rem;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .addButton span,
+  .insightButton span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .addButton {
+    min-width: min(36vw, 7.5rem);
+  }
+
+  .insightButton {
+    min-width: min(42vw, 8.5rem);
+  }
+
+  .addCalendarIcon,
+  .insightButtonIcon {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .nutritionGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .nutritionCard {
+    min-height: 0;
+    height: auto;
+    padding-inline: 0.5rem;
+    padding-block: 0.625rem;
+    gap: 0.3125rem;
+  }
+
+  .nutritionCard strong {
+    font-size: 0.875rem;
+    line-height: 1.15;
+    font-weight: 500;
+  }
+
+  .nutritionCard span {
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+
+  .detailGrid {
+    gap: 0;
+  }
+
+  .detailPanelsMerged {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: var(--space-3);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+  }
+
+  .detailPanel {
+    padding: 0;
+    min-height: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .detailPanel:first-child {
+    padding-bottom: 1rem;
+  }
+
+  .detailPanel:last-child {
+    padding-top: 1rem;
+  }
+
+  .detailPanelDivider {
+    display: block;
+    height: 1px;
+    width: calc(100% + (var(--space-3) * 2));
+    margin-inline: calc(-1 * var(--space-3));
+    background: #cecece;
+  }
+
+  .detailPanel h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .ingredientsList,
+  .instructionsList {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.35;
+    gap: 0.625rem;
+  }
+
+  .aiPanel {
+    min-height: 0;
+    padding: var(--space-3) var(--space-3);
+  }
+
+  .aiIcon {
+    width: 1.5625rem;
+    height: 1.5625rem;
+    flex-shrink: 0;
+  }
+
+  .aiHeader h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .aiPanel p {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+}

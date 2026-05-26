@@ -1,0 +1,33 @@
+.appShell {
+  min-height: 100vh;
+  background: var(--color-page-background);
+}
+
+.appShell__body {
+  width: min(100%, calc(var(--container-width) + (var(--page-padding-inline) * 2)));
+  margin-inline: auto;
+  padding-top: 0;
+  padding-inline: var(--page-padding-inline);
+  padding-bottom: var(--space-12);
+}
+
+.appShell__main {
+  padding-top: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .appShell__main {
+    padding-top: var(--space-8);
+  }
+}
+
+@media (max-width: 767px) {
+  .appShell__body {
+    padding-top: 0;
+    padding-bottom: calc(var(--space-1) + 4.25rem);
+  }
+
+  .appShell__main {
+    padding-top: var(--space-1);
+  }
+}

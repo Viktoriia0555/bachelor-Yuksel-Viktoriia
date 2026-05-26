@@ -1,0 +1,40 @@
+.selectWrapper {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.label {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.field {
+  position: relative;
+}
+
+.select {
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.9rem 2.75rem 0.9rem 1rem;
+  border: 1.5px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-strong);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  appearance: none;
+}
+
+.caret {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.message {
+  color: #cc4d23;
+  font-size: var(--font-size-xs);
+}

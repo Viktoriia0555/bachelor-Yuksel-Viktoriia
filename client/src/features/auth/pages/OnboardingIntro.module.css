@@ -1,0 +1,314 @@
+.page {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: var(--page-padding-inline);
+  padding-block: var(--page-padding-block);
+  color: var(--color-text-primary);
+}
+
+.heroHeader {
+  display: grid;
+  gap: 1.375rem;
+  justify-items: center;
+  text-align: center;
+}
+
+.girlImageMobile {
+  display: none;
+}
+
+.girlImageDesktop {
+  width: 100%;
+  max-height: 16.75rem;
+  object-fit: contain;
+}
+
+.title {
+  font-size: clamp(1.5rem, 1.214rem + 1.465vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.subtitle {
+  max-width: 42rem;
+  font-size: clamp(1rem, 0.905rem + 0.488vw, var(--font-size-lg));
+  line-height: 1.25;
+  text-align: center;
+}
+
+.welcomeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 4rem;
+  align-items: center;
+  width: 100%;
+  margin-top: clamp(2.5rem, 1.548rem + 4.884vw, 5rem);
+}
+
+.welcomeCopy {
+  display: grid;
+  gap: clamp(2rem, 1.524rem + 2.442vw, 3.25rem);
+  justify-items: start;
+}
+
+.welcomeCopy p {
+  max-width: 28.75rem;
+  font-size: clamp(0.875rem, 0.732rem + 0.733vw, var(--font-size-lg));
+  line-height: 1.22;
+}
+
+.actionButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(2.9375rem, 2.699rem + 1.221vw, 3.9375rem);
+  padding-block: clamp(0.875rem, 0.78rem + 0.488vw, 1.125rem);
+  padding-inline: clamp(1.25rem, 0.964rem + 1.465vw, 2rem);
+  border-radius: var(--radius-card);
+  box-shadow: -2px 2px 4px 2px rgba(0, 0, 0, 0.15);
+  font-size: clamp(1rem, 0.81rem + 0.977vw, var(--font-size-xl));
+  line-height: 1.2;
+  text-align: center;
+}
+
+.largeButton {
+  width: min(100%, clamp(14.5rem, 60vw, 18.25rem));
+}
+
+.primaryButton {
+  background: var(--gradient-accent-action);
+  color: #ffffff;
+}
+
+.secondaryButton {
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 3.25rem;
+  justify-content: center;
+  margin-top: clamp(2.75rem, 1.798rem + 4.884vw, 6.875rem);
+}
+
+.feature {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  min-width: 9rem;
+  font-size: clamp(1rem, 0.905rem + 0.488vw, var(--font-size-lg));
+  line-height: 1.2;
+  text-align: center;
+}
+
+.featureIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+}
+
+.signInPrompt {
+  margin-top: clamp(2rem, 1.333rem + 3.419vw, 3.75rem);
+  font-size: clamp(0.75rem, 0.607rem + 0.733vw, var(--font-size-lg));
+  line-height: 1.2;
+  text-align: center;
+}
+
+.textLink {
+  color: var(--color-accent-green);
+}
+
+.startPage {
+  padding-top: clamp(3.5rem, 2.31rem + 6.103vw, 6.75rem);
+}
+
+.startMain {
+  display: contents;
+}
+
+.startPage .heroHeader {
+  gap: clamp(2rem, 1rem + 5.128vw, 4.75rem);
+}
+
+.startPage .subtitle {
+  max-width: 34.25rem;
+}
+
+.authActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.25rem), 1fr));
+  gap: clamp(1rem, 0.571rem + 2.198vw, 2.125rem);
+  justify-content: center;
+  width: min(100%, 42rem);
+  margin-top: clamp(3rem, 2.429rem + 2.93vw, 4.75rem);
+}
+
+.authActions .actionButton {
+  width: 100%;
+}
+
+.startPage .features {
+  margin-top: clamp(4rem, 1.29rem + 13.897vw, 12.875rem);
+}
+
+@media (min-width: 768px) {
+  .page {
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    align-content: normal;
+    min-height: 100%;
+    padding-block: clamp(0.5rem, 1.8vh, 1.5rem);
+  }
+
+  .heroHeader {
+    gap: clamp(0.875rem, 2vh, 1.375rem);
+  }
+
+  .welcomeGrid {
+    align-self: center;
+    gap: clamp(2rem, 4vw, 4rem);
+    margin-top: clamp(2rem, 5vh, 4.25rem);
+    margin-bottom: clamp(1.5rem, 3vh, 3rem);
+  }
+
+  .welcomeCopy {
+    gap: clamp(1.75rem, 4vh, 3.25rem);
+  }
+
+  .girlImageDesktop {
+    max-height: clamp(12rem, 25vh, 16.75rem);
+  }
+
+  .features {
+    align-self: end;
+    gap: clamp(1rem, 2.5vh, 2rem) 3.25rem;
+    margin-top: 0;
+    padding-top: clamp(2rem, 5vh, 4.5rem);
+  }
+
+  .feature {
+    gap: clamp(0.75rem, 1.75vh, 1rem);
+  }
+
+  .signInPrompt {
+    margin-top: clamp(1.25rem, 3vh, 2.5rem);
+  }
+
+  .startPage {
+    grid-template-rows: minmax(0, 1fr) auto;
+    padding-top: clamp(1.75rem, 5vh, 4rem);
+  }
+
+  .startMain {
+    display: grid;
+    align-self: center;
+    justify-items: center;
+    width: 100%;
+    margin-bottom: clamp(1.5rem, 3vh, 3rem);
+  }
+
+  .startPage .heroHeader {
+    gap: clamp(1.5rem, 4vh, 3.5rem);
+  }
+
+  .authActions {
+    margin-top: clamp(2.25rem, 6vh, 4.75rem);
+  }
+
+  .startPage .features {
+    grid-row: 2;
+    margin-top: 0;
+    margin-bottom: clamp(2.75rem, 5.5vh, 4rem);
+  }
+}
+
+@media (max-width: 1023px) {
+  .welcomeGrid {
+    gap: 2.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .welcomeCopy {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .welcomeCopy p {
+    max-width: 36rem;
+  }
+
+  .girlImageDesktop {
+    max-width: 28rem;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .welcomePage .features {
+    display: none;
+  }
+
+  .girlImageMobile {
+    display: block;
+    width: min(100%, clamp(14rem, 60vw, 18rem));
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    object-fit: contain;
+  }
+
+  .girlImageDesktop {
+    display: none;
+  }
+
+  .startPage .feature {
+    font-size: 0.75rem;
+    min-width: 0;
+  }
+
+  .startPage .featureIcon {
+    width: 1.6875rem;
+    height: 1.6875rem;
+  }
+
+  .welcomeGrid {
+    margin-top: 2.5rem;
+  }
+
+  .welcomeCopy {
+    gap: 2rem;
+  }
+
+  .actionButton {
+    width: min(100%, clamp(14.5rem, 60vw, 18.25rem));
+  }
+
+  .authActions {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: min(100%, clamp(14.5rem, 60vw, 18.25rem));
+    margin-top: 3rem;
+  }
+
+  .authActions .actionButton {
+    width: 100%;
+  }
+
+  .features {
+    gap: 1.75rem;
+  }
+
+  .startPage .features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem 1rem;
+    justify-items: center;
+  }
+
+  .startPage .feature {
+    width: 100%;
+  }
+}

@@ -1,0 +1,464 @@
+.topNav {
+  position: static;
+  top: 0;
+  left: 50%;
+  z-index: 20;
+  width: min(100%, var(--container-width));
+  margin-inline: auto;
+  padding-top: var(--space-4);
+  /*transform: translateX(-50%);*/
+}
+
+.topNav__surface {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--nav-height);
+  padding-inline: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-panel);
+}
+
+.topNav__brand {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.topNav__brandImage {
+  width: 9.6375rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.topNav__nav {
+  display: none;
+  align-items: center;
+  gap: var(--space-8);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.topNav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  line-height: 1.2;
+  padding-block: var(--space-3);
+  transition: color 180ms ease;
+}
+
+.topNav__link:hover {
+  color: var(--color-accent);
+}
+
+.topNav__linkActive {
+  color: var(--color-text-primary);
+}
+
+.topNav__linkActive::after {
+  content: "";
+  position: absolute;
+  bottom: -0.3125rem;
+  left: 50%;
+  width: 2.0625rem;
+  height: 0.25rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  transform: translateX(-50%);
+}
+
+.topNav__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+.topNav__locale {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.5rem;
+  height: 2.375rem;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+}
+
+.topNav__languageWrap {
+  position: relative;
+}
+
+.topNav__languageDropdown {
+  position: absolute;
+  z-index: 21;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  width: 12rem;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-popover);
+}
+
+.topNav__languageItem {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+  width: 100%;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border-bottom: 1px solid #cecece;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  line-height: 1.2;
+  text-align: left;
+}
+
+.topNav__languageItem:last-child {
+  border-bottom: 0;
+}
+
+.topNav__languageCheckbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: 1px solid #cecece;
+  border-radius: 0.25rem;
+  background: #fdfcf8;
+}
+
+.topNav__languageCheckboxSelected {
+  border-color: var(--color-accent);
+  background: #fdfcf8;
+}
+
+.topNav__languageCheckIcon {
+  width: 0.75rem;
+  height: 0.875rem;
+  object-fit: contain;
+}
+
+.topNav__userMenuWrap {
+  position: relative;
+}
+
+.topNav__userChip {
+  display: inline-flex;
+  align-items: center;
+  height: 2.375rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+}
+
+.topNav__profileLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 100%;
+  padding-left: var(--space-2);
+  padding-right: var(--space-2);
+}
+
+.topNav__avatarIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.topNav__userName {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+}
+
+.topNav__caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 100%;
+  padding: 0;
+  color: var(--color-text-secondary);
+}
+
+.topNav__caretIcon {
+  width: 0.5rem;
+  height: 0.4375rem;
+}
+
+.topNav__mobileTabs {
+  display: none;
+}
+
+.topNav__compactMenu {
+  display: none;
+  position: relative;
+}
+
+.topNav__compactButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.375rem;
+  height: 2.375rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.topNav__compactIcon {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.topNav__compactDropdown {
+  position: absolute;
+  z-index: 21;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  display: grid;
+  width: 12rem;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-popover);
+}
+
+.topNav__compactLink {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border-bottom: 1px solid #cecece;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  line-height: 1.2;
+}
+
+.topNav__compactLink:last-child {
+  border-bottom: 0;
+}
+
+.topNav__compactLinkActive {
+  color: var(--color-accent);
+}
+
+.topNav__tab {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.875rem;
+  color: var(--color-text-primary);
+}
+
+.topNav__tabIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.topNav__tabLabel {
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+.topNav__tabActive {
+  color: var(--color-accent);
+}
+
+.topNav__tabActive .topNav__tabIcon {
+  filter: brightness(0) saturate(100%) invert(48%) sepia(98%) saturate(2539%) hue-rotate(352deg) brightness(102%)
+    contrast(104%);
+}
+
+.topNav__userDropdown {
+  position: absolute;
+  z-index: 21;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  width: 10.75rem;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-popover);
+}
+
+.topNav__dropdownItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border-bottom: 1px solid #cecece;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  line-height: 1.2;
+  text-align: left;
+}
+
+.topNav__dropdownItem:last-child {
+  border-bottom: 0;
+}
+
+@media (min-width: 896px) {
+  .topNav__nav {
+    display: flex;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1209px) {
+  .topNav {
+    width: min(100%, var(--two-card-panel-width));
+  }
+
+  .topNavWide {
+    width: min(100%, var(--container-width));
+  }
+}
+
+@media (min-width: 768px) and (max-width: 895px) {
+  .topNav__surface {
+    gap: var(--space-3);
+  }
+
+  .topNav__compactMenu {
+    display: block;
+    margin-left: auto;
+  }
+
+  .topNav__actions {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .topNav {
+    position: static;
+    left: auto;
+    transform: none;
+    padding-top: 0;
+    width: 100%;
+    margin-inline: 0;
+  }
+
+  .topNav__surface {
+    position: static;
+    z-index: 20;
+    padding-top: var(--space-3);
+    padding-inline: var(--space-4);
+    width: 100%;
+    margin-inline: 0;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+  }
+
+  .topNav__brandImage {
+    width: 6.6rem;
+  }
+
+  .topNav__locale {
+    min-width: 2.5rem;
+    height: 1.875rem;
+    font-size: 0.625rem;
+  }
+
+  .topNav__languageDropdown {
+    width: max-content;
+    min-width: 8.75rem;
+  }
+
+  .topNav__languageItem {
+    grid-template-columns: 1.125rem minmax(0, 1fr);
+    gap: 0.625rem;
+    min-height: 2.5rem;
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .topNav__languageCheckbox {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+
+  .topNav__languageCheckIcon {
+    width: 0.625rem;
+    height: 0.75rem;
+  }
+
+  .topNav__userChip {
+    height: 1.875rem;
+  }
+
+  .topNav__userName {
+    font-size: 0.625rem;
+  }
+
+  .topNav__profileLink {
+    gap: 0.375rem;
+  }
+
+  .topNav__actions {
+    gap: 0.5rem;
+  }
+
+  .topNav__caret {
+    width: 1.5rem;
+  }
+
+  .topNav__caretIcon {
+    width: 0.5rem;
+    height: 0.4375rem;
+  }
+
+  .topNav__userDropdown {
+    width: max-content;
+    min-width: 0;
+  }
+
+  .topNav__dropdownItem {
+    min-height: 2.5rem;
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+
+  .topNav__mobileTabs {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+    border-radius: 1.8125rem 1.8125rem 0 0;
+  }
+
+  .topNav__tabIcon {
+    filter: brightness(0) saturate(100%) invert(20%) sepia(1%) saturate(0%) hue-rotate(180deg) brightness(96%)
+      contrast(93%);
+  }
+}

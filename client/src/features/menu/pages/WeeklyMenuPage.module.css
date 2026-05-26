@@ -1,0 +1,620 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+  width: min(100%, var(--container-width));
+  margin-inline: auto;
+}
+
+.header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.header h1 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.header p {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+/* FALLBACK NOTICE: remove this toast block if generation diagnostics are no longer needed. */
+.toast {
+  position: fixed;
+  top: calc(var(--nav-height) + var(--space-12));
+  right: var(--space-8);
+  z-index: 40;
+  width: min(34rem, calc(100vw - (var(--space-8) * 2)));
+  padding: 1rem 1.125rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-popover);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  line-height: 1.35;
+  animation: toastSlideInRight 220ms ease-out;
+}
+
+.toastWarning {
+  border-color: rgba(207, 158, 41, 0.42);
+  background: #fff3cf;
+}
+
+@keyframes toastSlideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(calc(100% + var(--space-8)));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  min-height: 5.625rem;
+  padding: 1.125rem 1.5rem;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.weekChip {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 18.4375rem;
+  height: 3.3125rem;
+  padding: 0.125rem 0.125rem 0.125rem 1.5rem;
+  border: 2px solid #d9d9d9;
+  border-radius: 2.25rem;
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.mealsChip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 10.375rem;
+  height: 100%;
+  padding-inline: 1rem;
+  border-radius: 2.25rem;
+  background: #e9e9e9;
+  white-space: nowrap;
+}
+
+.toolbarActions {
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+}
+
+.explainButton,
+.generateButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 3.3125rem;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-action);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.explainButton {
+  width: 14rem;
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-surface);
+  color: var(--color-accent);
+}
+
+.generateButton {
+  width: 13.5rem;
+  background: var(--gradient-accent-action);
+  color: #ffffff;
+}
+
+.explainButton:disabled,
+.generateButton:disabled,
+.removeButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.actionIcon,
+.generateIcon {
+  width: 2.1875rem;
+  height: 2.1875rem;
+}
+
+.generateIcon {
+  filter: brightness(0) invert(1);
+}
+
+.menuPanel {
+  width: 100%;
+  min-height: 53.875rem;
+  padding: 1.25rem 1.1875rem;
+  overflow-x: auto;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.menuGrid {
+  display: grid;
+  min-width: 75rem;
+  gap: 0.875rem;
+  align-items: center;
+}
+
+.dayRow {
+  display: contents;
+}
+
+.headerCell,
+.dayCell {
+  display: flex;
+  align-items: center;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.headerCell {
+  justify-content: flex-start;
+  min-height: 2.5rem;
+  font-weight: 400;
+}
+
+.dayHeaderCell {
+  justify-content: center;
+}
+
+.dayCell {
+  justify-content: center;
+  min-height: 5.4375rem;
+  font-weight: 700;
+}
+
+.slotCell {
+  min-width: 0;
+  height: 5.4375rem;
+}
+
+.menuRecipeCard,
+.addSlotButton {
+  width: 100%;
+  max-width: 19.1875rem;
+  height: 5.4375rem;
+  border-radius: var(--radius-card);
+}
+
+.menuRecipeCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 0.875rem;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.6875rem;
+  background: var(--color-accent-soft);
+}
+
+.menuRecipeLink {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.menuRecipeImage,
+.menuRecipeImagePlaceholder {
+  width: 100%;
+  height: 4.0625rem;
+  border-radius: 0.5rem;
+}
+
+.menuRecipeImage {
+  object-fit: cover;
+}
+
+.menuRecipeImagePlaceholder {
+  background:
+    linear-gradient(135deg, rgba(255, 115, 34, 0.16), rgba(255, 165, 81, 0.2)),
+    #fff6ef;
+}
+
+.menuRecipeText {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+  padding-top: 0.125rem;
+}
+
+.menuRecipeText h2,
+.menuRecipeText p {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.menuRecipeText h2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.removeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0.875rem;
+  height: 0.875rem;
+  padding: 0;
+  margin-top: 0.125rem;
+}
+
+.crossIcon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.addSlotButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-surface);
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.plusIcon {
+  width: 1rem;
+  height: 0.9375rem;
+}
+
+.aiPanel {
+  min-height: 6.125rem;
+  padding: 1.125rem 1.5rem;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+}
+
+.aiHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.aiIcon {
+  width: 2.1875rem;
+  height: 2.1875rem;
+}
+
+.aiHeader h2 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.aiText,
+.aiPlaceholder {
+  margin-top: 0.4375rem;
+  font-size: var(--font-size-lg);
+  line-height: 1.3;
+}
+
+.aiText {
+  color: var(--color-text-primary);
+}
+
+.aiPlaceholder {
+  color: var(--color-text-secondary);
+}
+
+.status {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.4;
+}
+
+.mobileDayTabs,
+.mobileMenuPanel {
+  display: none;
+}
+
+.desktopMenuPanel {
+  display: block;
+}
+
+@media (max-width: 1279px) {
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toolbarActions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 767px) {
+  .page {
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  .toast {
+    top: var(--space-3);
+    right: var(--page-padding-inline);
+    left: var(--page-padding-inline);
+    width: auto;
+    padding: 0.75rem 0.875rem;
+    font-size: 0.875rem;
+    animation-name: toastSlideInTop;
+  }
+
+  @keyframes toastSlideInTop {
+    from {
+      opacity: 0;
+      transform: translateY(calc(-100% - var(--space-3)));
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .header {
+    gap: 0.25rem;
+  }
+
+  .header h1 {
+    font-size: 1.25rem;
+  }
+
+  .header p {
+    font-size: 0.875rem;
+  }
+
+  .mobileDayTabs {
+    display: block;
+  }
+
+  .mobileDayTabsList {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    padding: 0.125rem;
+    border: 0.125rem solid #d9d9d9;
+    border-radius: 2rem;
+    background: var(--color-surface);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .mobileDayTabsList::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobileDayTabButton {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 3.25rem;
+    padding: 0.75rem 0.5rem;
+    border: 0;
+    border-right: 0;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-size: 0.75rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+    box-shadow: inset -0.0625rem 0 0 #d9d9d9;
+  }
+
+  .mobileDayTabButton:last-child {
+    box-shadow: none;
+  }
+
+  .mobileDayTabButtonActive {
+    z-index: 2;
+    margin: -0.125rem -0.0625rem;
+    border: 0.125rem solid var(--color-accent);
+    border-radius: 2rem;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-action);
+    flex-grow: 1.08;
+  }
+
+  .mobileDayTabButton:has(+ .mobileDayTabButtonActive) {
+    box-shadow: none;
+  }
+
+  .toolbar {
+    align-items: stretch;
+    min-height: 0;
+    padding: 0;
+    gap: 0.75rem;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .weekChip {
+    width: fit-content;
+    min-width: 0;
+    height: 2.75rem;
+    padding: 0.125rem 0.125rem 0.125rem 0.875rem;
+    border-width: 0.125rem;
+    font-size: 0.75rem;
+    gap: 0.375rem;
+  }
+
+  .mealsChip {
+    min-width: 7.125rem;
+    height: 100%;
+    padding-inline: 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  .toolbarActions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 0.625rem;
+  }
+
+  .explainButton,
+  .generateButton {
+    flex: 1 1 0;
+    width: auto;
+    height: 2.75rem;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+
+  .actionIcon,
+  .generateIcon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .desktopMenuPanel {
+    display: none;
+  }
+
+  .mobileMenuPanel {
+    display: block;
+  }
+
+  .mobileMenuDivider {
+    width: 100%;
+    height: 0.0625rem;
+    background: #cecece;
+  }
+
+  .mobileMealList {
+    display: grid;
+    gap: 0.875rem;
+    margin-top: 0.875rem;
+  }
+
+  .mobileMealSection {
+    display: grid;
+    gap: 0.375rem;
+  }
+
+  .mobileMealTitle {
+    color: var(--color-text-primary);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .mobileSlotCell {
+    width: 100%;
+  }
+
+  .menuRecipeCard,
+  .addSlotButton {
+    max-width: none;
+    width: 100%;
+    min-height: 4.9375rem;
+    height: auto;
+    border-radius: 1.25rem;
+  }
+
+  .menuRecipeCard {
+    grid-template-columns: minmax(0, 1fr) 0.875rem;
+    gap: 0.5rem;
+    padding: 0.625rem;
+    background: var(--color-surface);
+  }
+
+  .menuRecipeLink {
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .menuRecipeImage,
+  .menuRecipeImagePlaceholder {
+    height: 3.75rem;
+  }
+
+  .menuRecipeText {
+    gap: 0.25rem;
+    padding-top: 0;
+  }
+
+  .menuRecipeText h2,
+  .menuRecipeText p,
+  .addSlotButton {
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .removeButton,
+  .crossIcon {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  .plusIcon {
+    width: 0.9375rem;
+    height: 0.9375rem;
+  }
+
+  .aiPanel {
+    padding: 0.875rem 1rem;
+  }
+
+  .aiIcon {
+    width: 1.5625rem;
+    height: 1.5625rem;
+  }
+
+  .aiHeader h2 {
+    font-size: 0.875rem;
+  }
+
+  .aiText,
+  .aiPlaceholder {
+    margin-top: 0.375rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+
+  .status {
+    font-size: 0.875rem;
+  }
+}

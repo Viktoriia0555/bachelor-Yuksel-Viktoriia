@@ -1,0 +1,9 @@
+{
+  "auth": {
+    "login": "Failed to sign in.",
+    "register": "Failed to create an account.",
+    "resetPassword": "Failed to reset password."
+  },
+  "generic": "Something went wrong.",
+  "network": "Unable to reach the server. Please try again."
+}

@@ -1,0 +1,89 @@
+{
+  "actions": {
+    "addToMenu": "Add to menu",
+    "generateInsight": "Generate AI Insight",
+    "generating": "Generating..."
+  },
+  "details": {
+    "aiInsights": "AI Insights",
+    "calories": "Calories",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "ingredients": "Ingredients",
+    "instructions": "Instructions",
+    "protein": "Protein",
+    "nutritionLabel": "Nutrition summary"
+  },
+  "errors": {
+    "favorite": "Failed to update favorites.",
+    "insight": "Failed to generate insight.",
+    "missingId": "Recipe id is missing.",
+    "loadDetails": "Failed to load recipe details.",
+    "loadList": "Failed to load recipes."
+  },
+  "favorites": {
+    "add": "Add to favorites",
+    "remove": "Remove from favorites"
+  },
+  "filters": {
+    "allergies": "Allergies",
+    "category": "Category",
+    "diet": "Diet",
+    "goal": "Goal",
+    "options": {
+      "balanced": "Balanced",
+      "dairy": "Dairy",
+      "dairyFree": "Dairy-free",
+      "eatHealthy": "Eat healthy",
+      "eggs": "Eggs",
+      "fish": "Fish",
+      "gainWeight": "Gain weight",
+      "gluten": "Gluten",
+      "glutenFree": "Gluten-free",
+      "highProtein": "High-protein",
+      "loseWeight": "Lose weight",
+      "lowCarb": "Low-carb",
+      "maintainWeight": "Maintain weight",
+      "nuts": "Nuts",
+      "over60": "Over 60 min",
+      "pescatarian": "Pescatarian",
+      "soy": "Soy",
+      "under15": "Under 15 min",
+      "under30": "Under 30 min",
+      "under60": "Under 60 min",
+      "vegan": "Vegan",
+      "vegetarian": "Vegetarian",
+      "wheat": "Wheat"
+    },
+    "search": "Search recipes",
+    "time": "Time"
+  },
+  "format": {
+    "grams": "{{value}} g",
+    "kcal": "{{value}} kcal",
+    "mealFallback": "Meal {{number}}",
+    "minutes": "{{value}} min",
+    "protein": "{{value}}g protein",
+    "servings": "{{value}} servings"
+  },
+  "insight": {
+    "placeholder": "Generating insight based on recipe nutrition and ingredients..."
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner"
+  },
+  "list": {
+    "empty": "No recipes found.",
+    "loadingMore": "Loading more recipes…",
+    "title": "Recipes",
+    "catalogLabel": "Recipes catalog",
+    "searchLabel": "Search recipes",
+    "searchPlaceholder": "Search recipes...",
+    "notFound": "Recipe not found.",
+    "loadingDetails": "Loading recipe details...",
+    "backToRecipes": "Back to Recipes",
+    "breadcrumb": "Recipe/{{title}}"
+  }
+}

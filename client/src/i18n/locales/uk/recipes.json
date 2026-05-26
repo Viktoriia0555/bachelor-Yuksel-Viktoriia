@@ -1,0 +1,89 @@
+{
+  "actions": {
+    "addToMenu": "Добавити до меню",
+    "generateInsight": "Згенерувати ШІ інсайт",
+    "generating": "Генерація..."
+  },
+  "details": {
+    "aiInsights": "ШІ інсайт",
+    "calories": "Калорії",
+    "carbs": "Вуглеводи",
+    "fat": "Жири",
+    "ingredients": "Інградієнти",
+    "instructions": "Інструкції",
+    "protein": "Білки",
+    "nutritionLabel": "Підсумок харчування"
+  },
+  "errors": {
+    "favorite": "Невдалося оновити улюблені.",
+    "insight": "Невдалося згенерувати інсайт.",
+    "missingId": "За даним id рецепту не знайдено.",
+    "loadDetails": "Невдалося завантажити деталі рецепту.",
+    "loadList": "Невдалося завантажити рецепти."
+  },
+  "favorites": {
+    "add": "Добавити до улюблених",
+    "remove": "Видалити з улюблених"
+  },
+  "filters": {
+    "allergies": "Алергії",
+    "category": "Категорія",
+    "diet": "Дієта",
+    "goal": "Ціль",
+    "options": {
+      "balanced": "Збалансована",
+      "dairy": "Молочка",
+      "dairyFree": "Без молочки",
+      "eatHealthy": "Здорове харчування",
+      "eggs": "Яйця",
+      "fish": "Риба",
+      "gainWeight": "Набрати вагу",
+      "gluten": "Глютен",
+      "glutenFree": "Без глютену",
+      "highProtein": "Високо-білкова",
+      "loseWeight": "Скинути вагу",
+      "lowCarb": "Низько-вуглеводна",
+      "maintainWeight": "Підтримання ваги",
+      "nuts": "Горіхи",
+      "over60": "Більше 60 хв",
+      "pescatarian": "Пескатаріанська",
+      "soy": "Соя",
+      "under15": "До 15 хв",
+      "under30": "До 30 хв",
+      "under60": "До 60 хв",
+      "vegan": "Веганська",
+      "vegetarian": "Вегатаріанська",
+      "wheat": "Пшениця"
+    },
+    "search": "Пошук рецепта",
+    "time": "Час"
+  },
+  "format": {
+    "grams": "{{value}} г",
+    "kcal": "{{value}} ккал",
+    "mealFallback": "Трапез {{number}}",
+    "minutes": "{{value}} хв",
+    "protein": "{{value}}g білків",
+    "servings": "{{value}} порцій"
+  },
+  "insight": {
+    "placeholder": "Згенерувати інсайт на основі харчової цінності рецептів та їхніх інгредієнтів..."
+  },
+  "meals": {
+    "breakfast": "Сніданок",
+    "lunch": "Обід",
+    "dinner": "Веччеря"
+  },
+  "list": {
+    "empty": "Рецептів не знайдено",
+    "loadingMore": "Завантаження рецептів…",
+    "title": "Рецепти",
+    "catalogLabel": "Каталог рецептів",
+    "searchLabel": "Пошук рецептів",
+    "searchPlaceholder": "Пошук рецептів...",
+    "notFound": "Рецепт не знайдено.",
+    "loadingDetails": "Завантаження деталей рецепта...",
+    "backToRecipes": "Назад до рецептів",
+    "breadcrumb": "Рецепт/{{title}}"
+  }
+}

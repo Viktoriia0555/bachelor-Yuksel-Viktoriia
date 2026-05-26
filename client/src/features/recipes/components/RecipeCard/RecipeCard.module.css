@@ -1,0 +1,315 @@
+.card {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  min-width: 0;
+  max-width: 23.0625rem;
+  min-height: 0;
+  aspect-ratio: 23.0625 / 23.5;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  height: auto;
+  flex: 0 0 auto;
+  aspect-ratio: 369 / 183;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background:
+    linear-gradient(135deg, rgba(240, 155, 73, 0.14), rgba(255, 115, 34, 0.16)),
+    #fff6ef;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorite {
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+  z-index: 2;
+}
+
+.body {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: clamp(0.75rem, 3.8%, 0.875rem) clamp(0.8125rem, 4.3%, 1rem) clamp(0.875rem, 5.4%, 1.25rem);
+}
+
+.textBlock {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.titleRow {
+  display: block;
+}
+
+.title {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  min-height: 1.5rem;
+  margin-top: clamp(0.4375rem, 2.7%, 0.625rem);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.protein {
+  color: var(--color-text-secondary);
+}
+
+.metaDot {
+  width: 0.25rem;
+  height: 0.25rem;
+  margin-inline: clamp(0.5rem, 3.8%, 0.875rem);
+  border-radius: 50%;
+  background: var(--color-text-secondary);
+}
+
+.tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(0.375rem, 2.7%, 0.625rem);
+  min-height: 1.75rem;
+  margin-top: clamp(0.625rem, 3.8%, 0.875rem);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: min(7.6875rem, 46%);
+  min-height: clamp(1.375rem, 7.6cqw, 1.75rem);
+  height: auto;
+  padding-inline: clamp(0.375rem, 2.2%, 0.5rem);
+  padding-block: 0.1875rem;
+  border-radius: var(--radius-recipe-tag);
+  background: var(--color-recipe-tag-background);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(0.5rem, 4%, 1rem);
+  margin-top: auto;
+  min-width: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.time {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  gap: clamp(0.25rem, 1.6%, 0.375rem);
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: clamp(0.25rem, 1.6%, 0.375rem);
+  color: var(--color-accent);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.clockIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.calendarIcon {
+  width: 1.5625rem;
+  height: 1.5625rem;
+}
+
+.plusIcon {
+  display: none;
+  width: 0.5625rem;
+  height: 0.5625rem;
+}
+
+@media (max-width: 767px) {
+  .card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: auto;
+    border-radius: 0.625rem;
+  }
+
+  .media {
+    grid-column: 1;
+    grid-row: 1;
+    width: min(10.4375rem, 42.79487179vw);
+    max-width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 167 / 105;
+    border-radius: var(--radius-card);
+    align-self: start;
+  }
+
+  .body {
+    display: contents;
+  }
+
+  .textBlock {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    padding: 0.5rem 0.625rem 0 0.625rem;
+    gap: clamp(0.375rem, 2.5vmin, 0.875rem);
+    align-self: stretch;
+  }
+
+  .titleRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.375rem;
+    min-width: 0;
+  }
+
+  .title {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.85rem;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: break-word;
+  }
+
+  .favorite {
+    position: static;
+    flex-shrink: 0;
+  }
+
+  .favorite :global(button) {
+    width: 1.0625rem;
+    height: 0.875rem;
+    padding: 0;
+  }
+
+  .favorite :global(svg) {
+    width: 1.0625rem;
+    height: 0.875rem;
+  }
+
+  .meta {
+    font-size: 0.85rem;
+  }
+
+  .meta {
+    min-height: 0;
+    margin-top: 0;
+  }
+
+  .metaDot {
+    margin-inline: 0.5rem;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    align-content: flex-end;
+    align-self: stretch;
+    min-height: 0;
+    margin-top: auto;
+    gap: clamp(0.25rem, 1.8vmin, 0.625rem);
+  }
+
+  /* Desktop cap 7.6875rem; scales down on narrow cards via vmin. */
+  .tag {
+    box-sizing: border-box;
+    flex: 0 1 auto;
+    width: fit-content;
+    max-width: min(7.6875rem, 100%);
+    min-width: 0;
+    min-height: clamp(1.125rem, 4.2vmin, 1.75rem);
+    height: auto;
+    align-self: stretch;
+    padding-inline: clamp(0.3125rem, 1.8vmin, 0.5rem);
+    padding-block: clamp(0.125rem, 1vmin, 0.25rem);
+    font-size: 0.85rem;
+  }
+
+  .footer {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 0;
+    padding: 0.625rem 0.625rem 0.625rem;
+    font-size: 0.875rem;
+  }
+
+  .time {
+    gap: 0.25rem;
+  }
+
+  .clockIcon {
+    width: 0.625rem;
+    height: 0.625rem;
+  }
+
+  .action {
+    gap: 0.25rem;
+    font-size: 0.875rem;
+  }
+
+  .calendarIconDesktop {
+    display: none;
+  }
+
+  .plusIcon {
+    display: block;
+  }
+}

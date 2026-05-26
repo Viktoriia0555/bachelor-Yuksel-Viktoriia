@@ -1,0 +1,61 @@
+{
+  "allergies": {
+    "add": "Add allergy",
+    "common": "Common allergies",
+    "errorClose": "Close",
+    "modalTitle": "Add Allergy",
+    "none": "No allergies",
+    "subtitle": "This helps us recommend recipes that fit your needs.",
+    "title": "Do you have any allergies or foods you avoid?"
+  },
+  "diet": {
+    "subtitle": "Choose your dietary preferences.",
+    "title": "Select your diet"
+  },
+  "goal": {
+    "subtitle": "Select your main goal to personalize your meal plan.",
+    "title": "What's your goal?"
+  },
+  "meals": {
+    "defaultNames": {
+      "breakfast": "Breakfast",
+      "dinner": "Dinner",
+      "lunch": "Lunch",
+      "snack": "Snack",
+      "supper": "Supper"
+    },
+    "error": "Failed to complete onboarding.",
+    "fieldLabel": "Meal {{number}} name",
+    "saving": "Saving...",
+    "subtitle": "Choose how many meals you usually prefer.",
+    "title": "How many meals per day?"
+  },
+  "steps": "Step {{activeStep}} of 4",
+  "options": {
+    "allergies": {
+      "dairy": "Dairy",
+      "eggs": "Eggs",
+      "fish": "Fish",
+      "gluten": "Gluten",
+      "nuts": "Nuts",
+      "soy": "Soy",
+      "wheat": "Wheat"
+    },
+    "diets": {
+      "balanced": "Balanced",
+      "dairyFree": "Dairy-free",
+      "glutenFree": "Gluten-free",
+      "highProtein": "High-protein",
+      "lowCarb": "Low-carb",
+      "pescatarian": "Pescatarian",
+      "vegan": "Vegan",
+      "vegetarian": "Vegetarian"
+    },
+    "goals": {
+      "eatHealthy": "Eat healthy",
+      "gainWeight": "Gain weight",
+      "loseWeight": "Lose weight",
+      "maintainWeight": "Maintain weight"
+    }
+  }
+}

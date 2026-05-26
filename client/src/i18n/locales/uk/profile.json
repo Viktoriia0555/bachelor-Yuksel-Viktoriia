@@ -1,0 +1,70 @@
+{
+  "auth": {
+    "email": "е-пошта",
+    "fullName": "Прізвище та Ім'я",
+    "password": "Пароль"
+  },
+  "foodPreferences": {
+    "allergies": "Алергії",
+    "diet": "Дієта",
+    "goal": "Ціль",
+    "maxCookingTime": "Максимальний час готування",
+    "mealsPerDay": "Прийомів їжі на день",
+    "title": "Харчові вподобання",
+    "options": {
+      "balanced": "Збалансована",
+      "vegan": "Веганська",
+      "vegetarian": "Вегатаріанська",
+      "pescatarian": "Пескатаріанська",
+      "glutenFree": "Без глютену",
+      "dairyFree": "Без молочки",
+      "highProtein": "Високо-білкова",
+      "lowCarb": "Низько-калорійна",
+      "loseWeight": "Скинути вагу",
+      "gainWeight": "Набрати вагу",
+      "eatHealthy": "Здорове харчування",
+      "maintainWeight": "Підтримання ваги",
+      "nuts": "Горіхи",
+      "soy": "Соя",
+      "dairy": "Молочка",
+      "eggs": "Яйця",
+      "wheat": "Пшениця",
+      "fish": "Риба",
+      "gluten": "Глютен"
+    }
+  },
+  "page": {
+    "title": "Профіль",
+    "loading": "Завантаження профілю...",
+    "userLabel": "Профіль користувача"
+  },
+  "messages": {
+    "authSaved": "Профіль оновлено успішно",
+    "preferencesSaved": "Харчові вподобання оновлено успішно"
+  },
+  "errors": {
+    "load": "Невдалося завантажити профіль",
+    "invalidEmail": "Будь ласка, введіть правильну e-пошту",
+    "updateAuth": "Невдалося оновити профіль",
+    "updatePreferences": "Невдалося оновити харчові вподобання"
+  },
+  "options": {
+    "none": "None",
+    "cooking": {
+      "under15": "До 15 хв",
+      "from15To30": "15-30 хв",
+      "from30To60": "30-60 хв",
+      "over60": "60+ хв"
+    },
+    "meals": {
+      "breakfast": "Сніданок",
+      "lunch": "Обід",
+      "dinner": "Веччеря",
+      "snack": "Перекус",
+      "supper": "Післявечірок",
+      "fallback": "Прийомів їжі {{number}}"
+    },
+    "saving": "Збереження...",
+    "saveChanges": "Зберегти зміни"
+  }
+}

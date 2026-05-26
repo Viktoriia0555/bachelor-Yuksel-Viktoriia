@@ -1,0 +1,173 @@
+.authLayout {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: grid;
+  justify-items: center;
+  grid-template-rows: auto 1fr;
+  background-color: #fff9f4;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.authLayoutCard {
+  grid-template-rows: 1fr;
+}
+
+.authLayoutCard .logo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: clamp(1.75rem, 1.464rem + 1.465vw, 2.125rem) auto 0;
+}
+
+.authLayoutCard .content {
+  min-height: 100vh;
+  padding-top: clamp(5.75rem, 5.083rem + 3.419vw, 7.5rem);
+}
+
+.authLayout::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 250, 247, 0.18);
+  pointer-events: none;
+}
+
+.logo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(100%, clamp(12.125rem, 9.404rem + 6.979vw, 16.9375rem));
+  max-width: min(100%, clamp(12.125rem, 9.404rem + 6.979vw, 16.9375rem));
+  height: auto;
+  margin: 2.125rem auto 1rem;
+  object-fit: contain;
+}
+
+.authLayoutIntro,
+.authLayoutStatus,
+.authLayoutOnboarding {
+  align-content: start;
+}
+
+.authLayoutIntro .logo {
+  margin-bottom: 4.625rem;
+}
+
+.authLayoutStatus .logo {
+  margin-bottom: 2.5rem;
+}
+
+.authLayoutOnboarding .logo {
+  margin-bottom: 4.375rem;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 0 1.5rem 1.5rem;
+}
+
+.authLayoutIntro .content {
+  align-items: start;
+  padding-bottom: 3rem;
+}
+
+.authLayoutStatus .content {
+  align-items: start;
+}
+
+.authLayoutOnboarding .content {
+  align-items: start;
+  padding-bottom: 3rem;
+}
+
+.card {
+  width: min(100%, 30.6875rem);
+  padding: 3.875rem 3.1875rem 3rem;
+  border: 1px solid rgba(206, 206, 206, 0.78);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: -4px -1px 9.6px 7px rgba(186, 146, 146, 0.11);
+}
+
+@media (min-width: 768px) {
+  .authLayoutIntro .logo {
+    margin-top: clamp(1.25rem, 3vh, 2.125rem);
+    margin-bottom: clamp(1.25rem, 4vh, 3.25rem);
+  }
+
+  .authLayoutIntro .content {
+    align-items: stretch;
+    min-height: 0;
+    padding-bottom: clamp(1rem, 2vh, 2rem);
+  }
+
+  .authLayoutOnboarding {
+    height: 100svh;
+    min-height: 0;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .authLayoutOnboarding .logo {
+    width: min(100%, clamp(12.125rem, 28svh, 16.9375rem));
+    max-width: min(100%, clamp(12.125rem, 28svh, 16.9375rem));
+    margin-top: clamp(1rem, 3svh, 2.125rem);
+    margin-bottom: clamp(1rem, 4.5svh, 4.375rem);
+  }
+
+  .authLayoutOnboarding .content {
+    align-items: stretch;
+    min-height: 0;
+    padding-bottom: clamp(0.75rem, 2vh, 1.5rem);
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 767px) {
+  .authLayoutOnboarding {
+    height: 100svh;
+    min-height: 0;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .logo {
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .authLayoutIntro .logo {
+    margin-bottom: 2.5rem;
+  }
+
+  .authLayoutStatus .logo {
+    margin-bottom: 1rem;
+  }
+
+  .authLayoutOnboarding .logo {
+    margin-top: clamp(1.5rem, 4vh, 2.25rem);
+    margin-bottom: clamp(1rem, 3vh, 2rem);
+  }
+
+  .content {
+    padding: 0 1rem 1rem;
+  }
+
+  .authLayoutOnboarding .content {
+    align-items: stretch;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .card {
+    width: min(80%, 22rem);
+    padding: 2.25rem 1.25rem 2rem;
+  }
+}

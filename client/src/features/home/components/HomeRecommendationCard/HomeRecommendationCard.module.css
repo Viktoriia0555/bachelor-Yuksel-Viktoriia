@@ -1,0 +1,108 @@
+.card {
+  display: grid;
+  width: 100%;
+  min-height: 19.9375rem;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  height: 11.4375rem;
+  background:
+    linear-gradient(135deg, rgba(240, 155, 73, 0.14), rgba(255, 115, 34, 0.16)),
+    #fff6ef;
+}
+
+.mediaLink {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorite {
+  position: absolute;
+  top: 0.875rem;
+  right: 0.875rem;
+}
+
+.favorite :global(button) {
+  width: 1.625rem;
+  height: 1.625rem;
+  padding: 0;
+}
+
+.favorite :global(svg) {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+
+.body {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.title {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.metaDot {
+  width: 0.25rem;
+  height: 0.25rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@media (max-width: 767px) {
+  .card {
+    min-height: auto;
+    box-shadow: 1px 0 4px 1px rgba(206, 206, 206, 0.63);
+    border-radius: 0.625rem;
+  }
+
+  .title {
+    font-size: 0.75rem;
+  }
+
+  .meta {
+    font-size: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .media {
+    height: 6rem;
+  }
+
+  .body {
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+
+  .favorite {
+    transform: scale(0.75);
+    transform-origin: top right;
+  }
+}

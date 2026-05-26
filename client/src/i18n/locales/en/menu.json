@@ -1,0 +1,103 @@
+{
+  "actions": {
+    "add": "Add",
+    "addRecipe": "Add recipe",
+    "explain": "Explain my menu",
+    "explaining": "Explaining...",
+    "generate": "Generate menu",
+    "generating": "Generating..."
+  },
+  "addRecipeModal": {
+    "title": "Add recipe to menu",
+    "close": "Close modal",
+    "day": "Day",
+    "meals": "Meals",
+    "search": "Search",
+    "searchLabel": "Search recipes by name or ingredients",
+    "searchPlaceholder": "Search by name or ingredients",
+    "result": "Result",
+    "loading": "Loading recipes...",
+    "loadingMore": "Loading more...",
+    "loadMore": "Load more",
+    "empty": "No recipes found.",
+    "preview": "Preview",
+    "choosePreview": "Choose a recipe to preview.",
+    "calories": "Calories",
+    "protein": "Protein",
+    "fat": "Fat",
+    "carb": "Carb",
+    "cancel": "Cancel",
+    "add": "Add to menu",
+    "adding": "Adding...",
+    "chooseBeforeAdd": "Choose a recipe before adding it to the menu.",
+    "errorAdd": "Failed to add recipe to menu.",
+    "errorLoad": "Failed to load recipes.",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "fallbackMeal": "Meal {{number}}",
+    "formatKcal": "{{value}} kcal",
+    "formatGrams": "{{value}} g",
+    "formatMinutes": "{{value}} min",
+    "formatServings": "{{value}} servings"
+  },
+  "errors": {
+    "clearSlot": "Failed to clear menu slot.",
+    "explain": "Failed to explain menu.",
+    "generate": "Failed to generate menu.",
+    "load": "Failed to load weekly menu."
+  },
+  "format": {
+    "kcal": "{{value}} kcal",
+    "mealFallback": "Meal {{number}}",
+    "mealsPerDay": "Meals/day: {{value}}",
+    "removeRecipe": "Remove {{recipeTitle}} from {{dayName}} {{mealName}}"
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack",
+    "supper": "Supper"
+  },
+  "grid": {
+    "day": "Day",
+    "label": "Weekly menu grid",
+    "loading": "Loading weekly menu..."
+  },
+  "days": {
+    "short": {
+      "monday": "Mon",
+      "tuesday": "Tue",
+      "wednesday": "Wed",
+      "thursday": "Thu",
+      "friday": "Fri",
+      "saturday": "Sat",
+      "sunday": "Sun"
+    }
+  },
+  "page": {
+    "actionsLabel": "Weekly menu actions",
+    "subtitle": "Plan meals for the week or generate a menu based on your profile.",
+    "thisWeek": "This week",
+    "title": "Weekly Menu"
+  },
+  "ai": {
+    "placeholder": "Generation explanation...",
+    "title": "AI Menu Explanation"
+  },
+  "fallback": {
+    "message": "Not enough recipes matched your strict preferences ({{matched}} of {{required}} needed). Fallback used: {{steps}}.",
+    "steps": {
+      "withoutGoal": "ignored the goal preference",
+      "relaxedTime": "extended cooking time up to {{minutes}} min",
+      "withoutGoalAndTime": "ignored the goal and extended cooking time up to {{minutes}} min",
+      "repeats": "allowed repeated recipes to fill the week",
+      "general": "broadened selection rules"
+    }
+  }
+}

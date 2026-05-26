@@ -1,0 +1,47 @@
+{
+  "actions": {
+    "add": "Add",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "next": "Next",
+    "save": "Save",
+    "saveChanges": "Save Changes",
+    "search": "Search",
+    "submit": "Submit",
+    "tryAgain": "Try again"
+  },
+  "language": {
+    "change": "Change language",
+    "en": "English",
+    "uk": "Українська"
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack",
+    "supper": "Supper",
+    "fallback": "Meal {{number}}"
+  },
+  "nav": {
+    "favorites": "Favorites",
+    "home": "Home",
+    "myMenu": "My Menu",
+    "primary": "Primary",
+    "profile": "Profile",
+    "recipes": "Recipes"
+  },
+  "status": {
+    "empty": "No results found.",
+    "loading": "Loading..."
+  },
+  "userMenu": {
+    "guest": "Guest",
+    "logout": "Log out",
+    "open": "Open profile menu",
+    "openProfile": "Open my profile"
+  }
+}

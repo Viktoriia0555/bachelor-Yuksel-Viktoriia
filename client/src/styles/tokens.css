@@ -1,0 +1,82 @@
+:root {
+  --color-page-background: #fff4e9;
+  --color-surface: #fffaf7;
+  --color-surface-strong: #ffffff;
+  --color-border: rgba(216, 216, 216, 0.94);
+  --color-border-strong: rgba(74, 74, 74, 0.08);
+  --color-text-primary: #333333;
+  --color-text-secondary: #757575;
+  --color-text-muted: #9b948e;
+  --color-accent: #ff7322;
+  --color-accent-button: linear-gradient(85.24deg, #FF7322 34.3%, #FFA551 88.37%);
+  --color-accent-soft: #ffd9bf;
+  --color-accent-green: #8bc34a;
+  --color-success: #91c94f;
+  --color-shadow: rgba(74, 74, 74, 0.12);
+  --color-shadow-soft: rgba(206, 206, 206, 0.63);
+
+  --font-family-base: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --line-height-tight: 1.15;
+  --line-height-base: 1.5;
+
+  --radius-xs: 0.5rem;
+  --radius-card: 10px;
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-panel: 1.25rem;
+  --radius-hero: 2.1875rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 3.7px 4px var(--color-shadow-soft);
+  --shadow-panel: 1px 0 4px 1px rgba(74, 74, 74, 0.25);
+  --shadow-popover: 4px -1px 11px rgba(0, 0, 0, 0.25);
+  --shadow-action: -2px 2px 4.1px rgba(0, 0, 0, 0.21);
+  --shadow-favorite-action: 0 2px 3.4px 1px rgba(0, 0, 0, 0.14);
+  --shadow-focus: 0 0 0 4px rgba(255, 115, 34, 0.15);
+  --gradient-accent-action: linear-gradient(85.24deg, #ff7322 34.3%, #ffa551 88.37%);
+  --color-recipe-tag-background: rgba(255, 115, 34, 0.3);
+  --radius-recipe-tag: 0.3125rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --container-width: 80rem;
+  --two-card-panel-width: 50.875rem;
+  --nav-height: 3.8125rem;
+  --page-padding-inline: 1rem;
+  --page-padding-block: 1.5rem;
+
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding-inline: 2rem;
+    --page-padding-block: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-padding-inline: var(--space-3);
+  }
+}
