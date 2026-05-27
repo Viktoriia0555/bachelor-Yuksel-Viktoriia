@@ -226,6 +226,92 @@
   }
 }
 
+@media (min-width: 768px) and (max-height: 44rem) {
+  .page {
+    padding-block: calc(0.75rem * var(--auth-intro-height-scale));
+  }
+
+  .heroHeader {
+    gap: calc(0.875rem * var(--auth-intro-height-scale));
+  }
+
+  .title {
+    font-size: calc(2.25rem * var(--auth-intro-height-scale));
+  }
+
+  .subtitle,
+  .welcomeCopy p,
+  .feature,
+  .signInPrompt {
+    font-size: calc(var(--font-size-lg) * var(--auth-intro-height-scale));
+  }
+
+  .welcomeGrid {
+    gap: calc(2rem * var(--auth-intro-height-scale));
+    margin-top: calc(2rem * var(--auth-intro-height-scale));
+    margin-bottom: calc(1.5rem * var(--auth-intro-height-scale));
+  }
+
+  .welcomeCopy {
+    gap: calc(1.75rem * var(--auth-intro-height-scale));
+  }
+
+  .girlImageDesktop {
+    max-height: calc(12rem * var(--auth-intro-height-scale));
+  }
+
+  .actionButton {
+    min-height: calc(3.9375rem * var(--auth-intro-height-scale));
+    padding-block: calc(1.125rem * var(--auth-intro-height-scale));
+    padding-inline: calc(2rem * var(--auth-intro-height-scale));
+    font-size: calc(var(--font-size-xl) * var(--auth-intro-height-scale));
+  }
+
+  .largeButton {
+    width: min(100%, calc(18.25rem * var(--auth-intro-height-scale)));
+  }
+
+  .features {
+    gap: calc(1rem * var(--auth-intro-height-scale)) calc(3.25rem * var(--auth-intro-height-scale));
+    padding-top: calc(2rem * var(--auth-intro-height-scale));
+  }
+
+  .feature {
+    gap: calc(1rem * var(--auth-intro-height-scale));
+    min-width: calc(9rem * var(--auth-intro-height-scale));
+  }
+
+  .featureIcon {
+    width: calc(2.5rem * var(--auth-intro-height-scale));
+    height: calc(2.5rem * var(--auth-intro-height-scale));
+  }
+
+  .signInPrompt {
+    margin-top: calc(1.25rem * var(--auth-intro-height-scale));
+  }
+
+  .startPage {
+    padding-top: calc(1.75rem * var(--auth-intro-height-scale));
+  }
+
+  .startMain {
+    margin-bottom: calc(1.5rem * var(--auth-intro-height-scale));
+  }
+
+  .startPage .heroHeader {
+    gap: calc(1.5rem * var(--auth-intro-height-scale));
+  }
+
+  .authActions {
+    gap: calc(2.125rem * var(--auth-intro-height-scale));
+    margin-top: calc(2.25rem * var(--auth-intro-height-scale));
+  }
+
+  .startPage .features {
+    margin-bottom: calc(2.75rem * var(--auth-intro-height-scale));
+  }
+}
+
 @media (max-width: 1023px) {
   .welcomeGrid {
     gap: 2.5rem;

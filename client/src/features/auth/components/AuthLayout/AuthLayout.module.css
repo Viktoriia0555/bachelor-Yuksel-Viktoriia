@@ -99,6 +99,12 @@
 }
 
 @media (min-width: 768px) {
+  .authLayoutIntro {
+    height: 100svh;
+    min-height: 0;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
   .authLayoutIntro .logo {
     margin-top: clamp(1.25rem, 3vh, 2.125rem);
     margin-bottom: clamp(1.25rem, 4vh, 3.25rem);
@@ -128,6 +134,65 @@
     min-height: 0;
     padding-bottom: clamp(0.75rem, 2vh, 1.5rem);
     overflow: hidden;
+  }
+}
+
+@media (min-width: 768px) and (max-height: 44rem) {
+  .authLayoutIntro {
+    --auth-intro-height-scale: clamp(0.58, calc((100svh - 0.5rem) / 44rem), 1);
+  }
+
+  .authLayoutIntro .logo {
+    width: calc(16.9375rem * var(--auth-intro-height-scale));
+    max-width: calc(16.9375rem * var(--auth-intro-height-scale));
+    margin-top: calc(1.5rem * var(--auth-intro-height-scale));
+    margin-bottom: calc(1.5rem * var(--auth-intro-height-scale));
+  }
+
+  .authLayoutIntro .content {
+    padding-bottom: calc(1rem * var(--auth-intro-height-scale));
+  }
+}
+
+@media (min-width: 768px) and (max-height: 42rem) {
+  .authLayoutOnboarding {
+    --auth-onboarding-height-scale: clamp(0.58, calc((100svh - 0.5rem) / 42rem), 1);
+  }
+
+  .authLayoutOnboarding .logo {
+    width: calc(12.125rem * var(--auth-onboarding-height-scale));
+    max-width: calc(12.125rem * var(--auth-onboarding-height-scale));
+    margin-top: calc(1rem * var(--auth-onboarding-height-scale));
+    margin-bottom: calc(1rem * var(--auth-onboarding-height-scale));
+  }
+
+  .authLayoutOnboarding .content {
+    padding-bottom: calc(0.75rem * var(--auth-onboarding-height-scale));
+  }
+}
+
+@media (min-width: 768px) and (max-height: 50rem) {
+  .authLayoutCard {
+    --auth-card-height-scale: clamp(0.64, calc((100svh - 1rem) / 50rem), 1);
+  }
+
+  .authLayoutCard .logo {
+    width: calc(16.9375rem * var(--auth-card-height-scale));
+    max-width: calc(16.9375rem * var(--auth-card-height-scale));
+    margin-top: calc(2.125rem * var(--auth-card-height-scale));
+  }
+
+  .authLayoutCard .content {
+    min-height: 100svh;
+    padding-top: calc(7.5rem * var(--auth-card-height-scale));
+    padding-bottom: calc(1.5rem * var(--auth-card-height-scale));
+  }
+
+  .authLayoutCard .card {
+    width: min(100%, calc(30.6875rem * var(--auth-card-height-scale)));
+    padding: calc(3.875rem * var(--auth-card-height-scale))
+      calc(3.1875rem * var(--auth-card-height-scale))
+      calc(3rem * var(--auth-card-height-scale));
   }
 }
 

@@ -63,7 +63,7 @@
     "kcal": "{{value}} ккал",
     "mealFallback": "Трапез {{number}}",
     "minutes": "{{value}} хв",
-    "protein": "{{value}}g білків",
+    "protein": "{{value}} г білків",
     "servings": "{{value}} порцій"
   },
   "insight": {
